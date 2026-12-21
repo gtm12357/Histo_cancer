@@ -1,0 +1,10 @@
+# Imported by the notebooks in notebooks/.
+# The original runs (Dec 2018 - Jan 2019) used PyTorch 0.4.1 and Pillow 5.3.0
+# on Google Colab, installed from inside each notebook; `google.colab` is
+# Colab-only. Rerunning today will likely need code updates or older pins.
+torch
+torchvision
+numpy
+pandas
+matplotlib
+Pillow
